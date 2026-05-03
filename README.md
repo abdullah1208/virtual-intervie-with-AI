@@ -81,7 +81,7 @@ AIVI/
 
 If you have already initialized the local repository, you can push it to your GitHub using:
 ```bash
-git remote add origin https://github.com/ujjwalanayal/AIVI-Artificial-Intelligence-virtual-Interviewer.git
+git remote add origin https://github.com/abdullah1208/virtual-intervie-with-AI.git
 git branch -M main
 git push -u origin main
 ```
